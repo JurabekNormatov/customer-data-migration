@@ -1,0 +1,35 @@
+[
+    {
+        "name": "Musterkunde GmbH",
+        "projectNr": "1234-567",
+        "unit": "mb",
+        "unitSize": 1,
+        "price": 25.00,
+        "exAmount": 0,
+        "aliases": ["MUSTER", "TEST"],
+        "blocks": [["MUSTER\\.(.*)\\.INVOIC", "MUSTER\\.(.*)\\.ORDERS"]],
+        "excludes": ["TEST.ORDER", "TEST.INVOICE"]
+    },
+    {
+        "name": "Beispiel AG",
+        "projectNr": "7890-123",
+        "unit": "pcs",
+        "unitSize": 1,
+        "price": 15.50,
+        "exAmount": 100,
+        "aliases": ["BEISPIEL"],
+        "blocks": [["BEISPIEL\\.(.*)\\.INVOIC"]],
+        "excludes": []
+    },
+    {
+        "name": "Test GmbH",
+        "projectNr": "5555-999",
+        "unit": "mb",
+        "unitSize": 2,
+        "price": 30.00,
+        "exAmount": 0,
+        "aliases": [],
+        "blocks": [[]],
+        "excludes": ["TEST.SLSRPT"]
+    }
+]
